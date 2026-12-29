@@ -1,17 +1,39 @@
 # Nuvio CN Providers
 
-面向 NuvioTV 的中文地区配置仓库。
+A curated collection of filtered provider manifests for Nuvio.
 
-## 当前状态
+## Provider manifests
 
-本仓库已创建，但目前**没有发布可供 NuvioTV 添加的 provider manifest**。
+Add any of the following manifest URLs in Nuvio:
 
-只有在确认来源具有合法授权、插件许可允许再分发，并核实其 NuvioTV / tvOS 兼容性后，才会加入插件。不会直接镜像或重新打包授权情况不明的第三方影视抓取插件。
+| Collection | Providers | Manifest |
+|---|---:|---|
+| Yoru (filtered) | 19 | [Open manifest](https://raw.githubusercontent.com/123Jack007/nuvio-cn-providers/main/yoru/manifest.json) |
+| Dustico (filtered) | 14 | [Open manifest](https://raw.githubusercontent.com/123Jack007/nuvio-cn-providers/main/dustico/manifest.json) |
+| CB Providers (filtered) | 20 | [Open manifest](https://raw.githubusercontent.com/123Jack007/nuvio-cn-providers/main/cb/manifest.json) |
 
-## 目标
+## What was changed
 
-- 优先收录官方或明确获得授权的内容来源
-- 核实 NuvioTV 插件格式及 Apple TV（tvOS）兼容性
-- 尽可能记录中国大陆网络可访问性测试结果
+- Removed duplicate scraper IDs within each source.
+- Excluded providers clearly targeted at Arabic-language or India-specific catalogs.
+- Excluded entries identified as disabled, notably slow, incompatible, or requiring unnecessary credentials.
+- Retained other providers where their metadata did not clearly indicate regional targeting.
 
-注意：仓库 manifest 可访问，不代表插件运行时依赖的第三方服务在中国大陆网络中一定可访问。
+The three collections remain separate. They are not merged into a single manifest.
+
+## Important notes
+
+- These are community-maintained filtered manifests, not official Nuvio releases.
+- Provider availability, playback quality, subtitle coverage, and regional accessibility are not guaranteed.
+- The manifest entries currently reference JavaScript provider files hosted by their respective upstream repositories. Those files have not been mirrored into this repository.
+- Nuvio compatibility and runtime behavior have not yet been independently verified on every platform, including Apple TV / tvOS.
+- A manifest URL being reachable does not mean its provider services will be reachable on your network.
+- Please respect the laws and copyright rules that apply in your location, and use content sources you are authorized to access.
+
+## Credits and licensing
+
+Provider metadata and JavaScript files remain associated with their respective upstream projects and authors. This repository currently provides filtered manifest indexes; it does not claim ownership of upstream provider code. Please refer to each upstream repository for its license, attribution requirements, and redistribution terms.
+
+## Repository
+
+[123Jack007/nuvio-cn-providers](https://github.com/123Jack007/nuvio-cn-providers)
