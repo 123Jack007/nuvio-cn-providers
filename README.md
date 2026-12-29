@@ -1,39 +1,33 @@
-# Nuvio CN Providers
+# Nuvio Provider Manifests
 
-A curated collection of filtered provider manifests for Nuvio.
+A collection of curated provider manifests for Nuvio.
 
-## Provider manifests
-
-Add any of the following manifest URLs in Nuvio:
+## Manifests
 
 | Collection | Providers | Manifest |
 |---|---:|---|
-| Yoru (filtered) | 19 | [Open manifest](https://raw.githubusercontent.com/123Jack007/nuvio-cn-providers/main/yoru/manifest.json) |
-| Dustico (filtered) | 14 | [Open manifest](https://raw.githubusercontent.com/123Jack007/nuvio-cn-providers/main/dustico/manifest.json) |
-| CB Providers (filtered) | 20 | [Open manifest](https://raw.githubusercontent.com/123Jack007/nuvio-cn-providers/main/cb/manifest.json) |
+| Yoru | 19 | [manifest.json](https://raw.githubusercontent.com/123Jack007/nuvio-cn-providers/main/yoru/manifest.json) |
+| Dustico | 14 | [manifest.json](https://raw.githubusercontent.com/123Jack007/nuvio-cn-providers/main/dustico/manifest.json) |
+| CB Providers | 20 | [manifest.json](https://raw.githubusercontent.com/123Jack007/nuvio-cn-providers/main/cb/manifest.json) |
 
-## What was changed
+Each collection is maintained separately. Provider IDs are deduplicated within each manifest.
 
-- Removed duplicate scraper IDs within each source.
-- Excluded providers clearly targeted at Arabic-language or India-specific catalogs.
-- Excluded entries identified as disabled, notably slow, incompatible, or requiring unnecessary credentials.
-- Retained other providers where their metadata did not clearly indicate regional targeting.
+## Usage
 
-The three collections remain separate. They are not merged into a single manifest.
+Copy the raw manifest URL for the collection you want to use and add it to Nuvio's provider or repository settings.
 
-## Important notes
+## Notes
 
-- These are community-maintained filtered manifests, not official Nuvio releases.
-- Provider availability, playback quality, subtitle coverage, and regional accessibility are not guaranteed.
-- The manifest entries currently reference JavaScript provider files hosted by their respective upstream repositories. Those files have not been mirrored into this repository.
-- Nuvio compatibility and runtime behavior have not yet been independently verified on every platform, including Apple TV / tvOS.
-- A manifest URL being reachable does not mean its provider services will be reachable on your network.
-- Please respect the laws and copyright rules that apply in your location, and use content sources you are authorized to access.
+- This is an independent community project and is not affiliated with the Nuvio project or the upstream provider authors.
+- Provider availability and compatibility may change without notice.
+- Manifest entries currently reference provider scripts hosted by their respective upstream repositories; the scripts are not mirrored here.
+- Playback, subtitles, and network accessibility depend on the individual provider services and your environment.
+- Use only content and services that you are legally authorized to access.
 
-## Credits and licensing
+## Attribution
 
-Provider metadata and JavaScript files remain associated with their respective upstream projects and authors. This repository currently provides filtered manifest indexes; it does not claim ownership of upstream provider code. Please refer to each upstream repository for its license, attribution requirements, and redistribution terms.
+Provider metadata and scripts remain the property of their respective authors and upstream projects. Refer to each upstream repository for licensing, attribution, and redistribution terms.
 
-## Repository
+## Source repository
 
-[123Jack007/nuvio-cn-providers](https://github.com/123Jack007/nuvio-cn-providers)
+[GitHub repository](https://github.com/123Jack007/nuvio-cn-providers)
