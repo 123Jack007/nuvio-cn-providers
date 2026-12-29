@@ -1,0 +1,302 @@
+{
+  "name": "Dustico's Repo (Filtered)",
+  "version": "1.0.0-filtered",
+  "scrapers": [
+    {
+      "id": "4khdhub",
+      "name": "4KHDHub",
+      "description": "Rapid HubCloud multi-host aggregator",
+      "version": "1.0.0",
+      "author": "Dustico",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/dustincos/nuvio-plugins/source/providers/4khdhub.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=4khdhub.link&sz=128",
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv"
+      ]
+    },
+    {
+      "id": "autoembed",
+      "name": "AutoEmbed",
+      "description": "Multi-source auto-embed streaming",
+      "version": "1.0.0",
+      "author": "Dustico",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/dustincos/nuvio-plugins/source/providers/autoembed.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=autoembed.app&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "castle",
+      "name": "Castle",
+      "description": "Decrypted high-quality links and multi-language subtitles",
+      "version": "1.0.0",
+      "author": "Dustico",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/dustincos/nuvio-plugins/source/providers/castle.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=api.hlowb.com&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "hdhub4u",
+      "name": "HDHub4u",
+      "description": "Rapid multi-host stream bypasser",
+      "version": "1.0.0",
+      "author": "Dustico",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/dustincos/nuvio-plugins/source/providers/hdhub4u.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=new1.hdhub4u.cl&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "hexa",
+      "name": "Hexa",
+      "description": "High-quality direct streaming links",
+      "version": "1.0.0",
+      "author": "Dustico",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/dustincos/nuvio-plugins/source/providers/hexa.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=hexa.su&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "moviebox",
+      "name": "MovieBox",
+      "description": "Watch movies and TV shows in HD quality",
+      "version": "1.0.0",
+      "author": "Dustico",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/dustincos/nuvio-plugins/source/providers/moviebox.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=h5.aoneroom.com&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "moviesdrive",
+      "name": "MoviesDrive",
+      "description": "Rapid HubCloud and FSL stream aggregator",
+      "version": "1.0.0",
+      "author": "Dustico",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/dustincos/nuvio-plugins/source/providers/moviesdrive.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=new5.moviesdrives.my&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "movix",
+      "name": "Movix",
+      "description": "Movies and TV series in English & subtitled or dubbed French (~5s)",
+      "version": "1.0.0",
+      "author": "wooodyhood",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/dustincos/nuvio-plugins/source/providers/movix.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=movix.cash&sz=256",
+      "contentLanguage": [
+        "en",
+        "fr"
+      ]
+    },
+    {
+      "id": "notorrent",
+      "name": "NoTorrent",
+      "description": "Free streaming for movies and TV episodes",
+      "version": "1.0.0",
+      "author": "Dustico",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/dustincos/nuvio-plugins/source/providers/notorrent.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://notorrent.nl/favicon.ico",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "playimdb",
+      "name": "PlayImdb",
+      "description": "Stream movies and shows via IMDB embeds",
+      "version": "1.0.0",
+      "author": "Dustico",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/dustincos/nuvio-plugins/source/providers/playimdb.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=streamimdb.me&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "uhdmovies",
+      "name": "UHDMovies",
+      "description": "High-quality driveseed and direct cloud link aggregator",
+      "version": "1.0.0",
+      "author": "Dustico",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/dustincos/nuvio-plugins/source/providers/uhdmovies.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=uhdmovies.casa&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "vidfast",
+      "name": "VidFastPro",
+      "description": "Multi-server streaming via VidFast Pro",
+      "version": "1.0.0",
+      "author": "Dustico",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/dustincos/nuvio-plugins/source/providers/vidfast.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=vidfast.pro&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "vidlink",
+      "name": "Vidlink",
+      "description": "Adaptive HLS streaming via Vidlink",
+      "version": "1.0.0",
+      "author": "Dustico",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/dustincos/nuvio-plugins/source/providers/vidlink.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=vidlink.pro&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "xpass",
+      "name": "Xpass",
+      "description": "High-speed streaming for movies and series",
+      "version": "1.0.0",
+      "author": "Dustico",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/dustincos/nuvio-plugins/source/providers/xpass.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=play.xpass.top&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    }
+  ]
+}
